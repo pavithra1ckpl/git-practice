@@ -2,4 +2,9 @@ a
 b
 c
 d
+<<<<<<< HEAD
 new
+=======
+e
+
+>>>>>>> 57be46509f5fa56e5c024f604facb0d3a43ca304
